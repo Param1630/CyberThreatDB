@@ -23,7 +23,6 @@ CyberThreatDB is a JavaFX desktop application backed by MySQL. It provides a str
 |---|---|
 | ![Unmatched Events](screenshots/07-unmatched-events.png) | ![Audit Logs](screenshots/08-audit-logs.webp) |
 
-## Demo video\n\n[Watch/download the short application walkthrough](demo/CyberThreatDB_Short_Demo.mp4).\n\n## Features
 
 - Dashboard with dynamic counts for threats, security events, incidents and threat indicators.
 - Threat management: maintain threat name, type, severity and description.
@@ -161,7 +160,3 @@ New matches are recorded in `event_indicator` without inserting duplicate event/
 
 **Parampreet Singh**  
 MCA | VIT Vellore
-
----
-
-This project was developed as an academic DBMS and cybersecurity application to demonstrate how relational database concepts can support threat-intelligence management and security-event investigation.
