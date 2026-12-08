@@ -159,4 +159,3 @@ New matches are recorded in `event_indicator` without inserting duplicate event/
 ## Author
 
 **Parampreet Singh**  
-MCA | VIT Vellore
